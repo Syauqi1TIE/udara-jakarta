@@ -1,0 +1,122 @@
+{
+  "Random Forest - A bertingkat": {
+    "matriks": [
+      [
+        51,
+        9,
+        0
+      ],
+      [
+        5,
+        608,
+        24
+      ],
+      [
+        0,
+        23,
+        383
+      ]
+    ],
+    "sumber": "dihitung ulang dari model dan data bersih"
+  },
+  "Aturan nilai terbesar - A bertingkat": {
+    "matriks": [
+      [
+        60,
+        0,
+        0
+      ],
+      [
+        44,
+        593,
+        0
+      ],
+      [
+        27,
+        75,
+        304
+      ]
+    ],
+    "sumber": "dihitung ulang dari model dan data bersih"
+  },
+  "Aturan nilai terbesar - A waktu": {
+    "matriks": [
+      [
+        12,
+        0,
+        0
+      ],
+      [
+        156,
+        346,
+        0
+      ],
+      [
+        108,
+        136,
+        11
+      ]
+    ],
+    "sumber": "dihitung ulang dari model dan data bersih"
+  },
+  "Random Forest - B bertingkat": {
+    "matriks": [
+      [
+        4,
+        0,
+        0
+      ],
+      [
+        3,
+        187,
+        0
+      ],
+      [
+        0,
+        2,
+        104
+      ]
+    ],
+    "sumber": "dihitung ulang dari model dan data bersih"
+  },
+  "Aturan nilai terbesar - B bertingkat": {
+    "matriks": [
+      [
+        4,
+        0,
+        0
+      ],
+      [
+        0,
+        190,
+        0
+      ],
+      [
+        0,
+        0,
+        106
+      ]
+    ],
+    "sumber": "dihitung ulang dari model dan data bersih"
+  },
+  "Random Forest - A waktu": {
+    "matriks": [
+      [
+        4,
+        8,
+        0
+      ],
+      [
+        32,
+        443,
+        27
+      ],
+      [
+        1,
+        205,
+        49
+      ]
+    ],
+    "sumber": "disusun ulang dari classification report di notebook (model waktu tidak disimpan)"
+  }
+}

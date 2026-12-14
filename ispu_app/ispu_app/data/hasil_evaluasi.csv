@@ -1,0 +1,10 @@
+Model,Akurasi,F1 macro,Recall Baik,Recall Sedang,Recall Buruk
+Dummy (kelas terbanyak) - A bertingkat,0.578,0.244,0.0,1.0,0.0
+Aturan nilai terbesar - A bertingkat,0.868,0.798,1.0,0.931,0.749
+Random Forest - A bertingkat,0.945,0.925,0.85,0.954,0.943
+Dummy (kelas terbanyak) - A waktu,0.653,0.263,0.0,1.0,0.0
+Aturan nilai terbesar - A waktu,0.48,0.29,1.0,0.689,0.043
+Random Forest - A waktu,0.645,0.408,0.333,0.882,0.192
+Dummy (kelas terbanyak) - B bertingkat,0.633,0.259,0.0,1.0,0.0
+Aturan nilai terbesar - B bertingkat,1.0,1.0,1.0,1.0,1.0
+Random Forest - B bertingkat,0.983,0.902,1.0,0.984,0.981
