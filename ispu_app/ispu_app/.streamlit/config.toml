@@ -1,0 +1,18 @@
+# Tema awal (Siang). Tema Malam dipilih lewat tombol "Tema" di sidebar aplikasi.
+[theme]
+base = "light"
+primaryColor = "#1F4E8C"
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#F3F5F8"
+textColor = "#1F2937"
+font = "sans serif"
+
+[server]
+maxUploadSize = 10          # MB, untuk halaman Prediksi dari File CSV
+runOnSave = false
+
+[browser]
+gatherUsageStats = false
+
+[client]
+toolbarMode = "minimal"     # sembunyikan menu pengembang
